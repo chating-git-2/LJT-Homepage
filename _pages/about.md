@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a first-year PhD candidate at the [HKUST NLP Group](https://www.hkust.edu.hk/), where I am supervised by Professor Junxian He. I received my B.Eng. from Shanghai Jiao Tong University (SJTU), graduating in June 2024. My research focuses on natural language processing and machine learning.
+I am a first-year PhD candidate at the HKUST NLP Group, where I am supervised by Professor Junxian He. I received my B.Eng. from Shanghai Jiao Tong University (SJTU), graduating in June 2024. My research focuses on natural language processing and machine learning.
 
 ## Research Interests
 
@@ -30,21 +30,21 @@ I am a first-year PhD candidate at the [HKUST NLP Group](https://www.hkust.edu.h
 
 ### 2025
 
-- **Junteng Liu**, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. ["SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond"](https://arxiv.org/abs/2502.14715). *arXiv*, 2025.
+- **Junteng Liu**, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. "SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond." *arXiv*, 2025.
 
-- **Junteng Liu**, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He. ["On the Perception Bottleneck of VLMs for Chart Understanding"](https://arxiv.org/abs/2503.07430). *arXiv*, 2025.
+- **Junteng Liu**, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He. "On the Perception Bottleneck of VLMs for Chart Understanding." *arXiv*, 2025.
 
 ### 2024
 
-- **Junteng Liu**, Shiqi Chen, Yu Cheng, Junxian He. ["On the Universal Truthfulness Hyperplane Inside LLMs"](https://aclanthology.org/2024.emnlp-main.114/). *EMNLP 2024*.
+- **Junteng Liu**, Shiqi Chen, Yu Cheng, Junxian He. "On the Universal Truthfulness Hyperplane Inside LLMs." *EMNLP 2024*.
 
-- Shiqi Chen, Miao Xiong, **Junteng Liu**, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He. ["In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation"](https://proceedings.mlr.press/v235/chen24bu.html). *ICML 2024*.
+- Shiqi Chen, Miao Xiong, **Junteng Liu**, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He. "In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation." *ICML 2024*.
 
 ### 2023
 
-- Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, **Junteng Liu**, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He. ["C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models"](https://proceedings.neurips.cc/paper_files/paper/2023/hash/31d4f7c47fda1a7b796ecddf67a7b2f-Abstract-Conference.html). *NeurIPS 2023*.
+- Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, **Junteng Liu**, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He. "C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models." *NeurIPS 2023*.
 
-- Jinghan Zhang, Shiqi Chen, **Junteng Liu**, Junxian He. ["Composing Parameter-Efficient Modules with Arithmetic Operations"](https://proceedings.neurips.cc/paper_files/paper/2023/hash/4e5e1d43e5d5dd9ec4f9f6a2f8e9c9e8-Abstract-Conference.html). *NeurIPS 2023*.
+- Jinghan Zhang, Shiqi Chen, **Junteng Liu**, Junxian He. "Composing Parameter-Efficient Modules with Arithmetic Operations." *NeurIPS 2023*.
 
 You can also find my articles on [my Google Scholar profile](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate).
 
